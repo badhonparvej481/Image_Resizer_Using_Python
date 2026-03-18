@@ -1,0 +1,2 @@
+pillow
+# pngquant is an external tool, install from https://pngquant.org or package manager (choco/brew/apt)

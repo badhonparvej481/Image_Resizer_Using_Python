@@ -1,0 +1,19 @@
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+build/
+dist/
+.Pipfile.lock
+pip-wheel-metadata/
+.python-version
+.idea/
+.vscode/
+*.egg-info/
+*.egg
+*.log
+# macOS
+.DS_Store
